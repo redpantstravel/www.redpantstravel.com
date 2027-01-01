@@ -1,0 +1,29 @@
+# DESTINOS. El primero se muestra más grande. encuadre (opcional) mueve la foto: horizontal vertical.
+- nombre: "Disneyland Resort"
+  lugar: "Anaheim, California"
+  texto: "Disneyland y Disney California Adventure, dos parques a unos pasos uno del otro."
+  foto: castillo.jpg
+  descripcion_foto: "Castillo de la Bella Durmiente en Disneyland"
+- nombre: "Walt Disney World"
+  lugar: "Orlando, Florida"
+  texto: "Cuatro parques temáticos y dos acuáticos."
+  foto: wdw.jpg
+  encuadre: "50% 52%"
+  descripcion_foto: "Carroza de Mickey y Minnie frente al castillo de Magic Kingdom"
+- nombre: "Universal Studios Hollywood"
+  lugar: "Los Ángeles, California"
+  texto: "Parque temático y recorrido por los estudios."
+  foto: hollywood.jpg
+  descripcion_foto: "Super Nintendo World en Universal Studios Hollywood"
+- nombre: "Universal Orlando Resort"
+  lugar: "Orlando, Florida"
+  texto: "Varios parques, incluido Epic Universe."
+  foto: epic.jpg
+  encuadre: "50% 35%"
+  descripcion_foto: "Entrada de Epic Universe"
+- nombre: "Disney Cruise Line"
+  lugar: "Salidas desde Florida y otros puertos"
+  texto: "Vacaciones en el mar para toda la familia."
+  foto: crucero.jpg
+  encuadre: "50% 45%"
+  descripcion_foto: "Barco de Disney Cruise Line visto desde el muelle"

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.analytics }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ site.analytics }}');</script>
+<title>{{ page.title }}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{ site.description }}">
+{% if page.noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
+<meta property="og:type" content="website"><meta property="og:locale" content="es_MX"><meta property="og:site_name" content="Red Pants Travel">
+<meta property="og:title" content="{{ page.title }}"><meta property="og:description" content="{{ site.description }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}"><meta property="og:image" content="{{ '/assets/img/rueda.jpg' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32"><link rel="icon" href="/assets/img/icon-192.png" sizes="192x192"><link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/sitio.css">
+</head><body>
+<header><div class="in"><a class="brand" href="/#inicio"><img src="/assets/img/logo.png" alt=""><span>Red Pants Travel</span></a>
+<nav aria-label="Principal"><a href="/#destinos">Destinos</a><a href="/#fotos">Fotos</a><a href="/#promociones">Promociones</a><a href="/#nosotros">Nosotros</a></nav><a class="btn" href="/#cotizar">Cotizar</a></div></header>
+{{ content }}
+<footer class="band"><div class="in"><div><h3>Promociones en tu correo</h3><form class="news" id="f-boletin" action="{{ site.boletin }}" method="POST" target="_blank"><label>Correo electrónico<input id="n-correo" name="EMAIL" type="email" autocomplete="email" required></label><input class="trampa" name="b_75bf10feff35cad88cceed5b4_05cf3d3285" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn">Suscribirme</button></form></div>
+<div><h3>Contacto</h3><ul><li><a href="{{ site.whatsapp }}">WhatsApp</a></li></ul><h3 style="margin-top:20px">Síguenos</h3><ul><li><a href="https://www.instagram.com/redpants.travel">Instagram</a></li><li><a href="https://www.facebook.com/RedPantsTravel">Facebook</a></li><li><a href="https://twitter.com/RedPantsTravel">X</a></li></ul></div>
+<p class="legal">© {{ 'now' | date: '%Y' }} Red Pants Travel. Somos asesores de viajes independientes de Archer Travel. Disney, Universal y los demás nombres mencionados son marcas de sus respectivos dueños. <a href="/politica-de-privacidad/">Política de privacidad</a></p></div></footer>
+<script src="/assets/js/sitio.js"></script>
+</body></html>
