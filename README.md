@@ -14,6 +14,20 @@ Landing page for Red Pants Travel. GitHub Pages builds it from the `main` branch
 
 Destination cards are in `_data/destinos.yml`. The WhatsApp link, form, newsletter and analytics settings are in `_config.yml`. The rest of the text is in `index.html`.
 
+## Tagged links
+Use these links instead of the plain address, so Google Analytics shows where each visitor came from.
+
+| Place | Link |
+| --- | --- |
+| Instagram profile | `https://www.redpantstravel.com/?utm_source=instagram&utm_medium=social&utm_campaign=perfil` |
+| Facebook page | `https://www.redpantstravel.com/?utm_source=facebook&utm_medium=social&utm_campaign=perfil` |
+| Threads profile | `https://www.redpantstravel.com/?utm_source=threads&utm_medium=social&utm_campaign=perfil` |
+| WhatsApp messages | `https://www.redpantstravel.com/?utm_source=whatsapp&utm_medium=mensaje&utm_campaign=directo` |
+| Email signature | `https://www.redpantstravel.com/?utm_source=correo&utm_medium=email&utm_campaign=firma` |
+| Newsletter | `https://www.redpantstravel.com/?utm_source=mailchimp&utm_medium=email&utm_campaign=boletin` |
+
+To track a single post or promotion, change only the last part, such as `utm_campaign=crucero_enero`. Use lowercase letters without accents or spaces, because Analytics counts `Instagram` and `instagram` as different sources. See the results under Reports, Acquisition, Traffic acquisition.
+
 ## Analytics
 Google Analytics (GA4) uses the `analytics` ID in `_config.yml`. Besides page views, the site sends two events:
 - `generate_lead`: a quote request was sent successfully.
