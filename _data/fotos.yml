@@ -1,0 +1,13 @@
+# GALERÍA. Sube la foto a assets/img y agrégala aquí. ancha: true ocupa dos espacios.
+- {archivo: cars.jpg, titulo: "Cars Land", descripcion: "Autos de Radiator Springs Racers entre rocas rojas al atardecer", ancha: true}
+- {archivo: submarino.jpg, titulo: "Tomorrowland", descripcion: "Submarino amarillo en la laguna de Disneyland"}
+- {archivo: elefantes.jpg, titulo: "Jungle Cruise", descripcion: "Elefantes en el agua en Jungle Cruise"}
+- {archivo: halcon.jpg, titulo: "Galaxy’s Edge", descripcion: "Millennium Falcon de noche"}
+- {archivo: epcot.jpg, titulo: "Atardecer en EPCOT", descripcion: "Cielo naranja reflejado en el agua de EPCOT", ancha: true}
+- {archivo: coco.jpg, titulo: "Magic Kingdom", descripcion: "Carroza nocturna de Coco en Magic Kingdom"}
+- {archivo: sirenita.jpg, titulo: "Disney California Adventure", descripcion: "Caballitos de mar de colores en la atracción de La Sirenita"}
+- {archivo: noche.jpg, titulo: "Disneyland de noche", descripcion: "Castillo de Disneyland iluminado en azul y rosa", ancha: true}
+- {archivo: berk.jpg, titulo: "Isle of Berk, Epic Universe", descripcion: "Portal de entrada a Isle of Berk"}
+- {archivo: bahamas.jpg, titulo: "Parada en las Bahamas", descripcion: "Pasarela de madera hacia una playa de mar turquesa en las Bahamas", ancha: true}
+- {archivo: toad.jpg, titulo: "Super Nintendo World", descripcion: "Castillo de Super Nintendo World"}
+- {archivo: dino.jpg, titulo: "Universal Studios Hollywood", descripcion: "Dinosaurio entre la vegetación"}

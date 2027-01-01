@@ -1,0 +1,10 @@
+title: Red Pants Travel
+url: https://www.redpantstravel.com
+description: "Te ayudamos a planear en español tu viaje a Disneyland, Walt Disney World, Universal y Disney Cruise Line."
+# Enlaces y servicios
+whatsapp: "https://wa.me/14075287337?text=Hola%2C%20quiero%20cotizar%20un%20viaje."
+formulario: "https://formspree.io/f/xwkawpdk"
+boletin: "https://redpantstravel.us21.list-manage.com/subscribe/post?u=75bf10feff35cad88cceed5b4&amp;id=05cf3d3285&amp;f_id=00d4cee1f0"
+analytics: G-G057Z4VFH3
+plugins: [jekyll-redirect-from, jekyll-sitemap]
+exclude: [README.md, Gemfile, Gemfile.lock]
