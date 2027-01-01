@@ -29,11 +29,12 @@ Use these links instead of the plain address, so Google Analytics shows where ea
 To track a single post or promotion, change only the last part, such as `utm_campaign=crucero_enero`. Use lowercase letters without accents or spaces, because Analytics counts `Instagram` and `instagram` as different sources. See the results under Reports, Acquisition, Traffic acquisition.
 
 ## Analytics
-Google Analytics (GA4) uses the `analytics` ID in `_config.yml`. Besides page views, the site sends two events:
-- `generate_lead`: a quote request was sent successfully.
-- `whatsapp_click`: someone tapped a WhatsApp link.
+Google Analytics (GA4) uses the `analytics` ID in `_config.yml`. Besides page views, the site sends three events:
+- `generate_lead`: a quote request was sent successfully. `destino` is the chosen destination and `promocion` the promotion button used, if any.
+- `whatsapp_click`: someone tapped a WhatsApp link. `ubicacion` is `portada` (top of the page), `cotizar` (quote section) or `pie` (footer).
+- `sign_up`: someone submitted the newsletter form. Mailchimp may still ask them to confirm.
 
-Mark both as key events in Google Analytics to see them as results. If you change what is tracked, update `politica-de-privacidad.html` too.
+`generate_lead` and `whatsapp_click` are key events in Google Analytics. `destino`, `promocion` and `ubicacion` must be registered there as custom dimensions to appear in reports. If you change what is tracked, update `politica-de-privacidad.html` too.
 
 ## Old site
 The blog that was here until January 2027 is saved on the `old-site-backup` branch.
