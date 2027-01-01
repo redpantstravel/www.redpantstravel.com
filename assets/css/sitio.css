@@ -44,7 +44,7 @@ form.q .btn{background:var(--red);color:#fff}form.q .btn:hover{background:var(--
 .msg{font-weight:500}.msg:empty{display:none}
 footer{background:var(--ink);color:#fff}footer .in{display:grid;grid-template-columns:1fr 1fr;gap:36px 72px}
 .news{display:flex;gap:10px;align-items:end;margin-top:12px}.news label{flex:1}
-footer ul{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:10px}footer li a{display:inline-block;padding:9px 0}footer .legal{grid-column:1/-1;font-size:14px;color:#d5cccd}
+footer ul{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:10px}footer li a{display:inline-block;padding:9px 0}footer .redes a{display:inline-flex;align-items:center;gap:8px}.redes svg{width:20px;height:20px;fill:currentColor;flex:none}footer .legal{grid-column:1/-1;font-size:14px;color:#d5cccd}
 @media(max-width:900px){nav{display:none}.dest{grid-template-columns:1fr 1fr}.dest li:first-child{grid-column:1/-1;grid-row:auto;min-height:400px}.dest li{min-height:240px}.head,.us,.quote .in{grid-template-columns:1fr}}
 @media(max-width:640px){.hero>img{height:44vh}.card{position:static;width:auto;border-radius:0;padding:28px 18px 36px}.acts .btn{flex:1 1 100%}header .btn{padding:10px 16px}.brand span{font-size:16px;line-height:1.1;max-width:6em}.dest,.steps ol,.promo ul,form.q,footer .in{grid-template-columns:1fr}.dest li{min-height:235px}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:44vw}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
